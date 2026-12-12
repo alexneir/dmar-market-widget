@@ -8,13 +8,13 @@
     "short": "DMAR",
     "report": "Market Trends Report",
     "url": "https://www.dmarealtors.com/market-trends-reports",
-    "month_url": "https://www.dmarealtors.com/news/market-trends/dmar-real-estate-market-trends-report-september-2026"
+    "month_url": "https://www.dmarealtors.com/news/market-trends/dmar-real-estate-market-trends-report-october-2026"
   },
-  "data_month": "2026-09",
-  "data_month_label": "September 2026",
-  "published": "2026-10-03",
-  "last_updated": "2026-12-05",
-  "next_expected": "2026-11-06",
+  "data_month": "2026-10",
+  "data_month_label": "October 2026",
+  "published": "2026-12-12",
+  "last_updated": "2026-12-12",
+  "next_expected": "2026-12-06",
   "metrics": [
     {
       "key": "median_close_price",
@@ -29,29 +29,29 @@
       "key": "active_listings",
       "label": "Active Listings",
       "format": "count",
-      "value": 13567,
+      "value": 13000,
       "mom": null,
-      "yoy": null,
+      "yoy": 3.87,
       "polarity": "neutral"
     },
     {
       "key": "closed_sales",
       "label": "Closed Sales",
       "format": "count",
-      "value": 2849,
-      "mom": -11.71,
-      "yoy": -21.39,
+      "value": 2748,
+      "mom": -8.58,
+      "yoy": -23.54,
       "polarity": "positive_up"
     },
     {
       "key": "days_in_mls",
       "label": "Median Days in MLS",
       "format": "days",
-      "value": 32,
+      "value": null,
       "prev_value": 21,
       "prev_year_value": 30,
       "mom": null,
-      "yoy": -3,
+      "yoy": null,
       "polarity": "positive_down"
     },
     {
@@ -69,14 +69,14 @@
       "format": "count",
       "value": null,
       "mom": null,
-      "yoy": -4.96,
+      "yoy": null,
       "polarity": "positive_up"
     }
   ],
   "notes": [
-    "Closed sales fell to 2,849, the fewest September closings on record dating back to 2008.",
-    "The attached segment had 7.21 months of inventory and a median close price of $365,500, down 6.28 percent year-over-year.",
-    "The detached year-to-date median close price was $650,000, matching each of the past two years."
+    "Detached homes sold at a median of $645,000, while attached homes sold at a median of $375,000.",
+    "Detached homes closed at 98.55 percent of list in 26 days; attached closed at 97.69 percent of list in 48 days.",
+    "Overall, homes closed at 98.36 percent of list price in October."
   ],
   "history": [
     {
@@ -131,6 +131,11 @@
       "month": "2026-09",
       "derived": false,
       "active_listings": 13567
+    },
+    {
+      "month": "2026-10",
+      "derived": false,
+      "active_listings": 13000
     }
   ]
 }
